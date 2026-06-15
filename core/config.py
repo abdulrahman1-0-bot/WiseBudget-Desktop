@@ -46,8 +46,8 @@ TRANSLATIONS = {
         "en": "ℹ️ About App"
     },
     "app_title": {
-        "ar": "💰 حساب المصروف الشهري",
-        "en": "💰 Monthly Expense Calculator"
+        "ar": "💰 WiseBudget",
+        "en": "💰 WiseBudget"
     },
     "window_title": {
         "ar": "WiseBudget",

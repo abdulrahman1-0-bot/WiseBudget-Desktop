@@ -16,7 +16,7 @@ class AddExpenseDialog(QDialog):
         self.setFixedWidth(380)
         self.setStyleSheet("""
             QDialog {
-                background-color: #1C1C1E;
+                background-color: #2A2A3E;
                 border-radius: 24px;
             }
         """)
